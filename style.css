@@ -1,0 +1,27 @@
+body{
+    background-color: gray;
+    font-size: xx-large;
+    font-style: normal;
+    background-position: 50%;
+    position: fixed;
+
+
+}
+;
+
+input{
+    background-color: rgb(138, 110, 70);
+    border-radius: 15px;
+    border: 10px;
+    font-weight: bold;
+    font-size: x-large;
+}
+
+button{
+    background-color:darkgray;
+    font-size: x-large;
+    border-radius: 15px;
+    
+}
+
+
